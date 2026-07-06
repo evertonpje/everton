@@ -1,6 +1,6 @@
 # Hi there, I'm Everton 👋
 
-I am a 21-year-old Information Systems student passionate about software development and solving complex problems. 
+I am a 22-year-old Information Systems student passionate about software development and solving complex problems. 
 
 ### 👨‍💻 About Me
 
